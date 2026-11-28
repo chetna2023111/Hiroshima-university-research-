@@ -1,0 +1,15 @@
+** sch_path: /foss/designs/RC circuit.sch
+**.subckt RC circuit
+R1 net2 net1 1k
+C1 net2 0 1p
+V1 net1 0 PULSE(0 1 0.5n 100p 100p 1n 2n)
+**** begin user architecture code
+
+
+.tran 100p 10n
+.save all
+
+
+**** end user architecture code
+**.ends
+.end
