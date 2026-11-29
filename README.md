@@ -1,7 +1,6 @@
 # Inductor S-parameters with the IHP SG13G2 open PDK
 
-Research environment and results for [one sentence on your research: SVD feature
-extraction from inductor S-parameters, using open-source EM simulation].
+Research environment and results
 
 ## Environment
 - IIC-OSIC-TOOLS (Docker) with the IHP SG13G2 Open PDK
@@ -21,6 +20,3 @@ extraction from inductor S-parameters, using open-source EM simulation].
 - Full two-port openEMS simulation of the PDK inductor `L_2n0_twoport.gds` completed.
 - Inductance about 2 nH near 10 GHz; self-resonance near 22.7 GHz.
 - Run time: about 3 hours on a laptop (4 threads, 4.8 GB RAM limit).
-
-## Next steps
-- [your next steps]
