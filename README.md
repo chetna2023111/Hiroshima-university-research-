@@ -16,7 +16,7 @@ Research environment and results
 - `openems_workflow/output/run_inductor_2port_data/run_inductor_2port.s2p`
   - S-parameters of the 2 nH test inductor, 0-30 GHz, 401 points
 
-## Results so far
+## Results
 - Full two-port openEMS simulation of the PDK inductor `L_2n0_twoport.gds` completed.
 - Inductance about 2 nH near 10 GHz; self-resonance near 22.7 GHz.
 - Run time: about 3 hours on a laptop (4 threads, 4.8 GB RAM limit).
