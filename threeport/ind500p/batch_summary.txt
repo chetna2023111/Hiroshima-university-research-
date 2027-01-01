@@ -1,0 +1,149 @@
+02:07:36 start OctaPCell_w4_s4_d60
+02:07:44 GEN3 readback d=60u Dmin=25.84u
+02:07:44 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+02:07:44 GEN3 outer TM2 size 84.02 x 115.02 um
+02:07:44 GEN3 cells: ['TOP_N2_w4_s4_d60']  written: OctaPCell_w4_s4_d60.gds
+02:07:44 GEN3 CHECK size expected 84.00 got 84.02 OK
+02:07:44 GEN3 CHECK size expected 84.00 got 84.02 OK
+02:12:16 start OctaPCell_w4_s4_d60
+02:12:27 GEN3 readback d=60u Dmin=25.84u
+02:12:27 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+02:12:27 GEN3 outer TM2 size 84.02 x 115.02 um
+02:12:27 GEN3 cells: ['TOP_N2_w4_s4_d60']  written: OctaPCell_w4_s4_d60.gds
+02:12:27 GEN3 CHECK size expected 84.00 got 84.02 OK
+02:12:27 GEN3 CHECK size expected 84.00 got 84.02 OK
+03:03:37 done OctaPCell_w4_s4_d60
+03:03:37 start OctaPCell_w4_s4_d65
+03:03:47 GEN3 readback d=65u Dmin=25.84u
+03:03:47 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+03:03:47 GEN3 outer TM2 size 89.02 x 120.02 um
+03:03:47 GEN3 cells: ['TOP_N2_w4_s4_d65']  written: OctaPCell_w4_s4_d65.gds
+03:03:47 GEN3 CHECK size expected 89.00 got 89.02 OK
+03:03:47 GEN3 CHECK size expected 89.00 got 89.02 OK
+03:27:52 done OctaPCell_w4_s4_d60
+03:27:52 start OctaPCell_w4_s4_d65
+03:28:16 GEN3 readback d=65u Dmin=25.84u
+03:28:16 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+03:28:16 GEN3 outer TM2 size 89.02 x 120.02 um
+03:28:16 GEN3 cells: ['TOP_N2_w4_s4_d65']  written: OctaPCell_w4_s4_d65.gds
+03:28:16 GEN3 CHECK size expected 89.00 got 89.02 OK
+03:28:16 GEN3 CHECK size expected 89.00 got 89.02 OK
+07:27:46 start OctaPCell_w4_s4_d60
+07:27:51 GEN3 readback d=60u Dmin=25.84u
+07:27:51 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+07:27:51 GEN3 outer TM2 size 84.02 x 115.02 um
+07:27:51 GEN3 cells: ['TOP_N2_w4_s4_d60']  written: OctaPCell_w4_s4_d60.gds
+07:27:51 GEN3 CHECK size expected 84.00 got 84.02 OK
+07:27:51 GEN3 CHECK size expected 84.00 got 84.02 OK
+07:55:49 done OctaPCell_w4_s4_d60
+07:55:49 start OctaPCell_w4_s4_d65
+07:55:58 GEN3 readback d=65u Dmin=25.84u
+07:55:58 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+07:55:58 GEN3 outer TM2 size 89.02 x 120.02 um
+07:55:58 GEN3 cells: ['TOP_N2_w4_s4_d65']  written: OctaPCell_w4_s4_d65.gds
+07:55:58 GEN3 CHECK size expected 89.00 got 89.02 OK
+07:55:58 GEN3 CHECK size expected 89.00 got 89.02 OK
+08:27:58 done OctaPCell_w4_s4_d65
+08:27:58 start OctaPCell_w4_s4_d70
+08:28:03 GEN3 readback d=70u Dmin=25.84u
+08:28:03 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+08:28:03 GEN3 outer TM2 size 94.02 x 125.02 um
+08:28:03 GEN3 cells: ['TOP_N2_w4_s4_d70']  written: OctaPCell_w4_s4_d70.gds
+08:28:03 GEN3 CHECK size expected 94.00 got 94.02 OK
+08:28:03 GEN3 CHECK size expected 94.00 got 94.02 OK
+09:04:20 done OctaPCell_w4_s4_d70
+09:04:20 start OctaPCell_w4_s4_d75
+09:04:27 GEN3 readback d=75u Dmin=25.84u
+09:04:27 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+09:04:27 GEN3 outer TM2 size 99.02 x 130.02 um
+09:04:27 GEN3 cells: ['TOP_N2_w4_s4_d75']  written: OctaPCell_w4_s4_d75.gds
+09:04:27 GEN3 CHECK size expected 99.00 got 99.02 OK
+09:04:27 GEN3 CHECK size expected 99.00 got 99.02 OK
+09:49:59 done OctaPCell_w4_s4_d75
+09:49:59 start OctaPCell_w4_s4_d79
+09:50:08 GEN3 readback d=79u Dmin=25.84u
+09:50:08 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+09:50:08 GEN3 outer TM2 size 103.02 x 134.02 um
+09:50:08 GEN3 cells: ['TOP_N2_w4_s4_d79']  written: OctaPCell_w4_s4_d79.gds
+09:50:08 GEN3 CHECK size expected 103.00 got 103.02 OK
+09:50:08 GEN3 CHECK size expected 103.00 got 103.02 OK
+10:36:05 done OctaPCell_w4_s4_d79
+10:36:05 skip OctaPCell_w5_s4_d60
+10:36:05 start OctaPCell_w5_s4_d65
+10:36:10 GEN3 readback d=65u Dmin=25.84u
+10:36:10 GEN3 bottom y=-1.000  TM1 legs [(-11.5, -6.5), (6.5, 11.5)]  TM2 legs [(-2.5, 2.5)]
+10:36:10 GEN3 outer TM2 size 93.02 x 124.02 um
+10:36:10 GEN3 cells: ['TOP_N2_w5_s4_d65']  written: OctaPCell_w5_s4_d65.gds
+10:36:10 GEN3 CHECK size expected 93.00 got 93.02 OK
+10:36:10 GEN3 CHECK size expected 93.00 got 93.02 OK
+11:12:25 done OctaPCell_w5_s4_d65
+11:12:25 start OctaPCell_w5_s4_d70
+11:12:31 GEN3 readback d=70u Dmin=25.84u
+11:12:31 GEN3 bottom y=-1.000  TM1 legs [(-11.5, -6.5), (6.5, 11.5)]  TM2 legs [(-2.5, 2.5)]
+11:12:31 GEN3 outer TM2 size 98.02 x 129.02 um
+11:12:31 GEN3 cells: ['TOP_N2_w5_s4_d70']  written: OctaPCell_w5_s4_d70.gds
+11:12:31 GEN3 CHECK size expected 98.00 got 98.02 OK
+11:12:31 GEN3 CHECK size expected 98.00 got 98.02 OK
+11:51:12 done OctaPCell_w5_s4_d70
+11:51:12 start OctaPCell_w5_s4_d75
+11:51:17 GEN3 readback d=75u Dmin=25.84u
+11:51:17 GEN3 bottom y=-1.000  TM1 legs [(-11.5, -6.5), (6.5, 11.5)]  TM2 legs [(-2.5, 2.5)]
+11:51:17 GEN3 outer TM2 size 103.02 x 134.02 um
+11:51:17 GEN3 cells: ['TOP_N2_w5_s4_d75']  written: OctaPCell_w5_s4_d75.gds
+11:51:17 GEN3 CHECK size expected 103.00 got 103.02 OK
+11:51:17 GEN3 CHECK size expected 103.00 got 103.02 OK
+12:33:37 done OctaPCell_w5_s4_d75
+12:33:37 start OctaPCell_w5_s4_d79
+12:33:46 GEN3 readback d=79u Dmin=25.84u
+12:33:46 GEN3 bottom y=-1.000  TM1 legs [(-11.5, -6.5), (6.5, 11.5)]  TM2 legs [(-2.5, 2.5)]
+12:33:46 GEN3 outer TM2 size 107.02 x 138.02 um
+12:33:46 GEN3 cells: ['TOP_N2_w5_s4_d79']  written: OctaPCell_w5_s4_d79.gds
+12:33:46 GEN3 CHECK size expected 107.00 got 107.02 OK
+12:33:46 GEN3 CHECK size expected 107.00 got 107.02 OK
+13:51:02 done OctaPCell_w5_s4_d79
+13:51:02 start OctaPCell_w6_s4_d60
+13:51:06 GEN3 readback d=60u Dmin=25.84u
+13:51:06 GEN3 bottom y=-1.000  TM1 legs [(-13.0, -7.0), (7.0, 13.0)]  TM2 legs [(-3.0, 3.0)]
+13:51:06 GEN3 outer TM2 size 99.22 x 130.22 um
+13:51:06 GEN3 cells: ['TOP_N2_w6_s4_d60']  written: OctaPCell_w6_s4_d60.gds
+13:51:06 GEN3 CHECK size expected 92.00 got 99.22 MISMATCH
+13:51:06 GEN3 CHECK size expected 92.00 got 99.22 MISMATCH
+14:16:55 start OctaPCell_w6_s4_d68
+14:17:06 GEN3 readback d=68u Dmin=25.84u
+14:17:06 GEN3 bottom y=-1.000  TM1 legs [(-13.0, -7.0), (7.0, 13.0)]  TM2 legs [(-3.0, 3.0)]
+14:17:06 GEN3 outer TM2 size 100.02 x 131.02 um
+14:17:06 GEN3 cells: ['TOP_N2_w6_s4_d68']  written: OctaPCell_w6_s4_d68.gds
+14:17:06 GEN3 CHECK size expected 100.00 got 100.02 OK
+14:17:06 GEN3 CHECK size expected 100.00 got 100.02 OK
+14:57:12 done OctaPCell_w6_s4_d68
+14:57:12 start OctaPCell_w6_s4_d70
+14:57:17 GEN3 readback d=70u Dmin=25.84u
+14:57:17 GEN3 bottom y=-1.000  TM1 legs [(-13.0, -7.0), (7.0, 13.0)]  TM2 legs [(-3.0, 3.0)]
+14:57:17 GEN3 outer TM2 size 102.02 x 133.02 um
+14:57:17 GEN3 cells: ['TOP_N2_w6_s4_d70']  written: OctaPCell_w6_s4_d70.gds
+14:57:17 GEN3 CHECK size expected 102.00 got 102.02 OK
+14:57:17 GEN3 CHECK size expected 102.00 got 102.02 OK
+15:38:24 done OctaPCell_w6_s4_d70
+15:38:24 start OctaPCell_w6_s4_d75
+15:38:29 GEN3 readback d=75u Dmin=25.84u
+15:38:29 GEN3 bottom y=-1.000  TM1 legs [(-13.0, -7.0), (7.0, 13.0)]  TM2 legs [(-3.0, 3.0)]
+15:38:29 GEN3 outer TM2 size 107.02 x 138.02 um
+15:38:29 GEN3 cells: ['TOP_N2_w6_s4_d75']  written: OctaPCell_w6_s4_d75.gds
+15:38:29 GEN3 CHECK size expected 107.00 got 107.02 OK
+15:38:29 GEN3 CHECK size expected 107.00 got 107.02 OK
+16:30:47 done OctaPCell_w6_s4_d75
+16:30:47 start OctaPCell_w6_s4_d79
+16:30:51 GEN3 readback d=79u Dmin=25.84u
+16:30:51 GEN3 bottom y=-1.000  TM1 legs [(-13.0, -7.0), (7.0, 13.0)]  TM2 legs [(-3.0, 3.0)]
+16:30:51 GEN3 outer TM2 size 111.02 x 142.02 um
+16:30:51 GEN3 cells: ['TOP_N2_w6_s4_d79']  written: OctaPCell_w6_s4_d79.gds
+16:30:51 GEN3 CHECK size expected 111.00 got 111.02 OK
+16:30:51 GEN3 CHECK size expected 111.00 got 111.02 OK
+17:24:06 done OctaPCell_w6_s4_d79
+18:55:55 start OctaPCell_w4_s4_d80
+18:56:02 GEN3 readback d=80u Dmin=25.84u
+18:56:02 GEN3 bottom y=-1.000  TM1 legs [(-10.0, -6.0), (6.0, 10.0)]  TM2 legs [(-2.0, 2.0)]
+18:56:02 GEN3 outer TM2 size 104.02 x 135.02 um
+18:56:02 GEN3 cells: ['TOP_N2_w4_s4_d80']  written: OctaPCell_w4_s4_d80.gds
+18:56:02 GEN3 CHECK size expected 104.00 got 104.02 OK
+18:56:02 GEN3 CHECK size expected 104.00 got 104.02 OK
