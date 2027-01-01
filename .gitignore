@@ -2,3 +2,8 @@
 *.log
 *.psf
 *.tmp
+threeport/ind500p/output/
+threeport/ind500p/*.log
+threeport/ind500p/openEMS_OctaPCell_*.py
+threeport/ind500p/OctaPCell_*.gds
+__pycache__/
